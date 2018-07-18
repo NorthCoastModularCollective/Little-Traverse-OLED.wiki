@@ -31,10 +31,6 @@ You can desolder the LED by using a soldering iron or a hot air rework station.
 
 ![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7787.jpg?raw=true)
 
-![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7788.jpg?raw=true)
-
-![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7789.jpg?raw=true)
-
 ![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7791.jpg?raw=true)
 
 ### Step 3: Adding the OLED displays to the front panel
