@@ -6,7 +6,7 @@ For a complete list of the parts needed for this build, consult the [BOM](https:
 
 ### Step 1: Preparing the OLED displays
 
-Before beginning the module build, you will need to modify one of the two OLED displays by desoldering a single SMD resistor, moving its position, and desoldering it into the new position. 
+Before beginning the module build, you will need to modify one of the two OLED displays by desoldering a single SMD resistor, moving its position, and desoldering it into the new position. You can desolder the LED by using a soldering iron or a hot air rework station.
 
 ![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7775.jpg?raw=true)
 
