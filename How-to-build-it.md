@@ -6,11 +6,15 @@ For a complete list of the parts needed for this build, consult the [BOM](https:
 
 ### Step 1: Preparing the OLED displays
 
-Before beginning the module build, you will need to modify one of the two OLED displays by desoldering a single SMD resistor, moving its position, and desoldering it into the new position. You can desolder the LED by using a soldering iron or a hot air rework station.
+Before beginning the module build, you will need to modify one of the two OLED displays by desoldering a single SMD resistor that sets the OLED's I2C address, moving its position, and desoldering it into the new position. This allows the Terminal Tedium to use both OLED displays at once, since they will each have a unique I2C address. 
 
 ![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7775.jpg?raw=true)
 
+In the example below, the resistor will be moved from the 0X78 address to the 0X7A address.
+
 ![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7774.jpg?raw=true)
+
+You can desolder the LED by using a soldering iron or a hot air rework station.
 
 ![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7778.jpg?raw=true)
 
