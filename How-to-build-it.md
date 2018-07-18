@@ -20,8 +20,18 @@ Before beginning the module build, you will need to modify one of the two OLED d
 
 2. Solder Pi Hat board
     1. 2 x 20 header
-    2. 1 x 10 header (optional)
+    2. 1 x 10 header (optional - used to allow access to unused GPIO pins for later experimentation)
     3. 2 x 4 power headers
+
+![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7786.jpg?raw=true)
+
+![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7787.jpg?raw=true)
+
+![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7788.jpg?raw=true)
+
+![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7789.jpg?raw=true)
+
+![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7791.jpg?raw=true)
 
 ### Step 3: Adding the OLED displays to the front panel
 
