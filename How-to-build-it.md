@@ -12,8 +12,6 @@ Before beginning the module build, you will need to modify one of the two OLED d
 
 ![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7775.jpg?raw=true)
 
-![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7777.jpg?raw=true)
-
 ![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7778.jpg?raw=true)
 
 ![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7781.jpg?raw=true)
