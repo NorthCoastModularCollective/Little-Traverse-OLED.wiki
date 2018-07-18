@@ -1,1 +1,27 @@
-How to build it
+## Parts Overview
+
+For a complete list of the parts needed for this build, consult the BOM. Here's a photo of everything laid out.
+
+
+### Step 1: Preparing the OLED displays
+
+Before beginning the module build, you will need to modify one of the two OLED displays by desoldering a single SMD resistor & moving its position. 
+
+
+### Step 2: Building the Pi Hat
+
+2. Solder Pi Hat board
+    1. 2 x 20 header
+    2. 1 x 10 header (optional)
+    3. 2 x 4 power headers
+
+### Step 3: Adding the OLED displays to the front panel
+
+    1. OX7A on top
+    2. Place 4 screws from the front of the panel, then immediately add a nut to each
+    3. Put the OLED in place, then add another nut to each screw and gently tighten it down
+
+### Step 4: Adding the panel mount USB cables to the front panel
+
+    1. Unscrew the 2 screws from the front panel mount on the cable
+    2. Position the USB panel mount, then screw the screws back in through the panel.
