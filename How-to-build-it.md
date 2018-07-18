@@ -67,10 +67,11 @@ Before beginning the module build, you will need to modify one of the two OLED d
 If you're adding the Little Traverse Bay OLED to an existing Terminal Tedium module, you'll need to follow steps 1-5 below. If you are building the Little Traverse Bay OLED along with building a new Terminal Tedium module, you should pick up at step 6 as you are building your Terminal Tedium.
 
 1. Remove the Pi from the Terminal Tedium
-2. Remove the front panel from the Terminal Tedium
 
 ![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7806.jpg?raw=true)
 
 ![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7807.jpg?raw=true)
+
+2. Remove the front panel from the Terminal Tedium
 
 ![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7808.jpg?raw=true)
