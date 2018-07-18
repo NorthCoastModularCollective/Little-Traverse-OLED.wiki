@@ -8,6 +8,15 @@ For a complete list of the parts needed for this build, consult the [BOM](https:
 
 Before beginning the module build, you will need to modify one of the two OLED displays by desoldering a single SMD resistor & moving its position. 
 
+![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7774.jpg?raw=true)
+
+![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7775.jpg?raw=true)
+
+![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7777.jpg?raw=true)
+
+![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7778.jpg?raw=true)
+
+![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7781.jpg?raw=true)
 
 ### Step 2: Building the Pi Hat
 
