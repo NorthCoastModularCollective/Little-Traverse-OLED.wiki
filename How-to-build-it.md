@@ -2,6 +2,7 @@
 
 For a complete list of the parts needed for this build, consult the BOM. Here's a photo of everything laid out.
 
+![](https://github.com/NorthCoastModularCollective/Little-Traverse-OLED/blob/master/build_guide/IMG_7773.jpg?raw=true)
 
 ### Step 1: Preparing the OLED displays
 
